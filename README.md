@@ -80,7 +80,7 @@ nike-airjordan/
 
 Crafted with dedication and passion by **Aniket**
 - **GitHub:** [@Aniket9525-oss](https://github.com/Aniket9525-oss)
-- **Email:** ishantgupta6094@gmail.com
+- **Email:** 
 
 ---
 
