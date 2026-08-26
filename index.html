@@ -1,0 +1,642 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIKE AIR JORDAN — Defy Gravity | Official Collection</title>
+  <meta name="description" content="Explore the iconic Nike Air Jordan collection. From the legendary Air Jordan 1 Retro to limited-edition grails. Handcrafted with premium materials for champions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="assets/jordan-logo.png" />
+</head>
+<body class="theme-chicago">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <span>FREE EXPRESS SHIPPING ON ALL AIR JORDAN ORDERS OVER $150 • 30-DAY HASSLE-FREE RETURNS</span>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo">
+        <img src="assets/jordan-logo.png" alt="Jordan Jumpman Logo" class="jumpman-logo" />
+        <span class="brand-text">JORDAN</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#featured" class="nav-link">Grail Vault</a>
+        <a href="#collection" class="nav-link">Collection</a>
+        <a href="#heritage" class="nav-link">The Legacy</a>
+        <a href="#size-guide" class="nav-link" id="open-size-modal">Size Guide</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="nav-icon-btn" id="search-btn" title="Search Jordans" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+        <button class="cart-btn" id="cart-btn" aria-label="View Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SEARCH OVERLAY -->
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="Search Air Jordan 1, Retro 4, Chicago..." />
+      <button id="close-search" class="close-search-btn">&times;</button>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg-glow" id="hero-glow"></div>
+    <div class="hero-watermark">JORDAN</div>
+
+    <div class="hero-container">
+      <!-- Left Content -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          <span id="hero-tag">ICONIC RETRO 2026 EDITION</span>
+        </div>
+        
+        <h1 class="hero-title" id="hero-title">
+          AIR JORDAN 1<br />
+          <span class="highlight-text" id="hero-subtitle">RETRO HIGH OG</span>
+        </h1>
+
+        <p class="hero-desc" id="hero-desc">
+          Born on the hardwood in 1985, immortalized in street culture. Crafted with premium full-grain leather, encapsulated Air-Sole cushioning, and the timeless wings insignia that defied gravity.
+        </p>
+
+        <!-- Colorway Selector -->
+        <div class="colorway-selector">
+          <span class="selector-label">SELECT COLORWAY:</span>
+          <div class="color-options">
+            <button class="color-dot active chicago" data-color="chicago" data-image="assets/jordan1-chicago.png" data-name="Chicago Red" data-price="$180" data-glow="rgba(225, 6, 0, 0.35)" title="Chicago Red"></button>
+            <button class="color-dot royal" data-color="royal" data-image="assets/jordan1-royal.png" data-name="Royal Blue" data-price="$180" data-glow="rgba(29, 78, 216, 0.35)" title="Royal Blue"></button>
+            <button class="color-dot shadow" data-color="shadow" data-image="assets/jordan1-shadow.png" data-name="Shadow Grey" data-price="$170" data-glow="rgba(107, 114, 128, 0.35)" title="Shadow Grey"></button>
+            <button class="color-dot retro" data-color="retro" data-image="assets/jordan-retro.png" data-name="Heritage Classic" data-price="$195" data-glow="rgba(217, 119, 6, 0.35)" title="Heritage Classic"></button>
+          </div>
+          <span class="selected-color-name" id="selected-color-name">Chicago Red (1985 OG)</span>
+        </div>
+
+        <!-- Size Picker -->
+        <div class="size-selector">
+          <div class="size-header">
+            <span class="selector-label">SELECT SIZE (US MEN):</span>
+            <button class="size-guide-link" id="size-guide-btn">Size Guide</button>
+          </div>
+          <div class="size-grid" id="hero-sizes">
+            <button class="size-chip" data-size="7.5">7.5</button>
+            <button class="size-chip" data-size="8.0">8.0</button>
+            <button class="size-chip" data-size="8.5">8.5</button>
+            <button class="size-chip active" data-size="9.0">9.0</button>
+            <button class="size-chip" data-size="9.5">9.5</button>
+            <button class="size-chip" data-size="10.0">10.0</button>
+            <button class="size-chip" data-size="10.5">10.5</button>
+            <button class="size-chip" data-size="11.0">11.0</button>
+            <button class="size-chip" data-size="12.0">12.0</button>
+          </div>
+        </div>
+
+        <!-- Price & Action CTA -->
+        <div class="hero-cta-group">
+          <div class="hero-price-box">
+            <span class="price-label">PRICE</span>
+            <span class="hero-price" id="hero-price">$180.00</span>
+          </div>
+          <button class="btn-primary" id="hero-add-bag">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+            ADD TO BAG
+          </button>
+          <a href="#featured" class="btn-secondary">EXPLORE VAULT</a>
+        </div>
+      </div>
+
+      <!-- Right Interactive Sneaker Stage -->
+      <div class="hero-stage">
+        <div class="sneaker-card-3d" id="sneaker-3d-stage">
+          <div class="shoe-reflection"></div>
+          <img src="assets/jordan1-chicago.png" alt="Air Jordan 1 Retro High OG" class="hero-sneaker-img" id="hero-sneaker-img" />
+          <div class="shoe-shadow"></div>
+          
+          <div class="floating-spec spec-1">
+            <span class="spec-title">AIR-SOLE UNIT</span>
+            <span class="spec-desc">Impact cushioning in heel</span>
+          </div>
+
+          <div class="floating-spec spec-2">
+            <span class="spec-title">GENUINE LEATHER</span>
+            <span class="spec-desc">Full-grain durability</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE TICKER -->
+  <div class="marquee-ticker">
+    <div class="ticker-track">
+      <span>DEFY GRAVITY</span> • <span>AIR JORDAN 1 RETRO</span> • <span>BANNED IN 1985</span> • <span>FLIGHT CLUB</span> • <span>JUMPMAN HERITAGE</span> • <span>NO. 23 LEGEND</span> • <span>DEFY GRAVITY</span> • <span>AIR JORDAN 1 RETRO</span> • <span>BANNED IN 1985</span> • <span>FLIGHT CLUB</span> • <span>JUMPMAN HERITAGE</span> • <span>NO. 23 LEGEND</span> •
+    </div>
+  </div>
+
+  <!-- FEATURED SNEAKERS (GRAIL VAULT) -->
+  <section class="featured-section" id="featured">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">MOST COVETED DROPS</span>
+          <h2 class="section-title">THE GRAIL VAULT</h2>
+        </div>
+        <p class="section-subtitle">
+          Hand-curated selection of the most legendary Jordan silhouettes, engineered for pinnacle style and court performance.
+        </p>
+      </div>
+
+      <div class="products-grid" id="featured-grid">
+        <!-- Card 1 -->
+        <div class="product-card" data-tilt>
+          <div class="card-badge bestseller">BESTSELLER</div>
+          <div class="card-image-box">
+            <img src="assets/jordan1-chicago.png" alt="Air Jordan 1 Chicago" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Men's Retro High</span>
+            <h3 class="product-name">Air Jordan 1 Retro High 'Chicago'</h3>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="reviews">(4.9 • 3,420 Reviews)</span>
+            </div>
+            <div class="card-footer">
+              <span class="product-price">$180.00</span>
+              <button class="add-card-btn" data-id="aj1-chicago" data-name="Air Jordan 1 High 'Chicago'" data-price="180" data-img="assets/jordan1-chicago.png">
+                + ADD
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="product-card" data-tilt>
+          <div class="card-badge limited">GRAIL STATUS</div>
+          <div class="card-image-box">
+            <img src="assets/jordan4-black.png" alt="Air Jordan 4 Bred Reimagined" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Men's Retro 4</span>
+            <h3 class="product-name">Air Jordan 4 Retro 'Bred Reimagined'</h3>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="reviews">(5.0 • 1,890 Reviews)</span>
+            </div>
+            <div class="card-footer">
+              <span class="product-price">$215.00</span>
+              <button class="add-card-btn" data-id="aj4-bred" data-name="Air Jordan 4 'Bred Reimagined'" data-price="215" data-img="assets/jordan4-black.png">
+                + ADD
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="product-card" data-tilt>
+          <div class="card-badge collab">LIMITED COLLAB</div>
+          <div class="card-image-box">
+            <img src="assets/jordan-travis.png" alt="Travis Scott x Air Jordan 1 Low" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Special Edition</span>
+            <h3 class="product-name">Travis Scott x Air Jordan 1 Low 'Mocha'</h3>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="reviews">(4.9 • 860 Reviews)</span>
+            </div>
+            <div class="card-footer">
+              <span class="product-price">$350.00</span>
+              <button class="add-card-btn" data-id="aj1-travis" data-name="Travis Scott x AJ1 Low 'Mocha'" data-price="350" data-img="assets/jordan-travis.png">
+                + ADD
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="product-card" data-tilt>
+          <div class="card-badge iconic">HERITAGE ICON</div>
+          <div class="card-image-box">
+            <img src="assets/jordan1-royal.png" alt="Air Jordan 1 Royal" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Men's Retro High</span>
+            <h3 class="product-name">Air Jordan 1 Retro High 'Royal Blue'</h3>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="reviews">(4.8 • 2,110 Reviews)</span>
+            </div>
+            <div class="card-footer">
+              <span class="product-price">$180.00</span>
+              <button class="add-card-btn" data-id="aj1-royal" data-name="Air Jordan 1 High 'Royal Blue'" data-price="180" data-img="assets/jordan1-royal.png">
+                + ADD
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="product-card" data-tilt>
+          <div class="card-badge new">CHAMPIONSHIP</div>
+          <div class="card-image-box">
+            <img src="assets/jordan-concord.png" alt="Air Jordan 11 Concord" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Men's Retro 11</span>
+            <h3 class="product-name">Air Jordan 11 Retro 'Concord 45'</h3>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="reviews">(5.0 • 4,520 Reviews)</span>
+            </div>
+            <div class="card-footer">
+              <span class="product-price">$225.00</span>
+              <button class="add-card-btn" data-id="aj11-concord" data-name="Air Jordan 11 Retro 'Concord'" data-price="225" data-img="assets/jordan-concord.png">
+                + ADD
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="product-card" data-tilt>
+          <div class="card-badge classic">ORIGINAL '88</div>
+          <div class="card-image-box">
+            <img src="assets/jordan3-cement.png" alt="Air Jordan 3 White Cement" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Men's Retro 3</span>
+            <h3 class="product-name">Air Jordan 3 Retro 'White Cement'</h3>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="reviews">(4.9 • 2,980 Reviews)</span>
+            </div>
+            <div class="card-footer">
+              <span class="product-price">$210.00</span>
+              <button class="add-card-btn" data-id="aj3-cement" data-name="Air Jordan 3 'White Cement'" data-price="210" data-img="assets/jordan3-cement.png">
+                + ADD
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERITAGE STORY SECTION ("THE LEGACY OF 23") -->
+  <section class="heritage-section" id="heritage">
+    <div class="container">
+      <div class="heritage-grid">
+        <div class="heritage-content">
+          <span class="section-tag">HERITAGE & INNOVATION</span>
+          <h2 class="heritage-title">THE LEGACY OF 23</h2>
+          <blockquote class="jordan-quote">
+            &ldquo;I&apos;ve missed more than 9,000 shots in my career. I&apos;ve lost almost 300 games. 26 times, I&apos;ve been trusted to take the game winning shot and missed. I&apos;ve failed over and over and over again in my life. And that is why I succeed.&rdquo;
+            <cite>— MICHAEL JORDAN</cite>
+          </blockquote>
+          
+          <div class="timeline-features">
+            <div class="timeline-item">
+              <span class="timeline-year">1985</span>
+              <h4>BANNED ON COURT</h4>
+              <p>The NBA banned the original black and red colorway for violating uniform policy. Nike paid the $5,000 fine per game, sparking a cultural revolution.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">1988</span>
+              <h4>THE FREE THROW LINE DUNK</h4>
+              <p>Michael soared from the charity stripe in the AJ3, birthing the iconic Jumpman flight silhouette forever.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">2026</span>
+              <h4>UNRIVALED STREETWEAR APEX</h4>
+              <p>From Olympic podiums to Paris Fashion Week, Air Jordans remain the undisputed apex of sneaker royalty.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="heritage-visual">
+          <div class="heritage-card">
+            <img src="assets/jordan-retro.png" alt="Air Jordan Legacy Silhouette" class="heritage-shoe" />
+            <div class="heritage-stats">
+              <div class="stat">
+                <span class="stat-num">6x</span>
+                <span class="stat-label">NBA Champion</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">5x</span>
+                <span class="stat-label">League MVP</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">14x</span>
+                <span class="stat-label">All-Star</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL COLLECTION SECTION -->
+  <section class="collection-section" id="collection">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">BROWSE CATALOG</span>
+        <h2 class="section-title">AIR JORDAN ROSTER</h2>
+        
+        <!-- Filter Tabs -->
+        <div class="filter-tabs">
+          <button class="tab-btn active" data-filter="all">All Models</button>
+          <button class="tab-btn" data-filter="high">High Tops</button>
+          <button class="tab-btn" data-filter="retro4">Retro 4s & 3s</button>
+          <button class="tab-btn" data-filter="lows">Lows & Collabs</button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="collection-grid">
+        <!-- Item 1 -->
+        <div class="product-card" data-category="high">
+          <div class="card-image-box">
+            <img src="assets/jordan1-chicago.png" alt="Air Jordan 1 High" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Retro High OG</span>
+            <h3 class="product-name">Air Jordan 1 'Lost & Found'</h3>
+            <div class="card-footer">
+              <span class="product-price">$190.00</span>
+              <button class="add-card-btn" data-id="aj1-lostfound" data-name="Air Jordan 1 'Lost & Found'" data-price="190" data-img="assets/jordan1-chicago.png">+ ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="product-card" data-category="retro4">
+          <div class="card-image-box">
+            <img src="assets/jordan4-black.png" alt="Air Jordan 4" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Retro 4</span>
+            <h3 class="product-name">Air Jordan 4 'Military Black'</h3>
+            <div class="card-footer">
+              <span class="product-price">$210.00</span>
+              <button class="add-card-btn" data-id="aj4-military" data-name="Air Jordan 4 'Military Black'" data-price="210" data-img="assets/jordan4-black.png">+ ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="product-card" data-category="high">
+          <div class="card-image-box">
+            <img src="assets/jordan1-royal.png" alt="Air Jordan 1 Royal" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Retro High OG</span>
+            <h3 class="product-name">Air Jordan 1 High 'Royal Reimagined'</h3>
+            <div class="card-footer">
+              <span class="product-price">$180.00</span>
+              <button class="add-card-btn" data-id="aj1-royalre" data-name="AJ1 'Royal Reimagined'" data-price="180" data-img="assets/jordan1-royal.png">+ ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="product-card" data-category="lows">
+          <div class="card-image-box">
+            <img src="assets/jordan-travis.png" alt="Travis Scott AJ1" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Cactus Jack Collab</span>
+            <h3 class="product-name">Air Jordan 1 Low 'Reverse Mocha'</h3>
+            <div class="card-footer">
+              <span class="product-price">$380.00</span>
+              <button class="add-card-btn" data-id="aj1-revmocha" data-name="AJ1 Low 'Reverse Mocha'" data-price="380" data-img="assets/jordan-travis.png">+ ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="product-card" data-category="high">
+          <div class="card-image-box">
+            <img src="assets/jordan1-shadow.png" alt="Air Jordan 1 Shadow" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Retro High OG</span>
+            <h3 class="product-name">Air Jordan 1 'Shadow 2.0'</h3>
+            <div class="card-footer">
+              <span class="product-price">$175.00</span>
+              <button class="add-card-btn" data-id="aj1-shadow2" data-name="Air Jordan 1 'Shadow 2.0'" data-price="175" data-img="assets/jordan1-shadow.png">+ ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="product-card" data-category="retro4">
+          <div class="card-image-box">
+            <img src="assets/jordan3-cement.png" alt="Air Jordan 3" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Retro 3</span>
+            <h3 class="product-name">Air Jordan 3 'Fire Red Reimagined'</h3>
+            <div class="card-footer">
+              <span class="product-price">$210.00</span>
+              <button class="add-card-btn" data-id="aj3-firered" data-name="Air Jordan 3 'Fire Red'" data-price="210" data-img="assets/jordan3-cement.png">+ ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="product-card" data-category="lows">
+          <div class="card-image-box">
+            <img src="assets/jordan-low.png" alt="Air Jordan 1 Low" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Men's Low</span>
+            <h3 class="product-name">Air Jordan 1 Low 'Bred Toe'</h3>
+            <div class="card-footer">
+              <span class="product-price">$130.00</span>
+              <button class="add-card-btn" data-id="aj1-lowbred" data-name="Air Jordan 1 Low 'Bred Toe'" data-price="130" data-img="assets/jordan-low.png">+ ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 8 -->
+        <div class="product-card" data-category="retro4">
+          <div class="card-image-box">
+            <img src="assets/jordan-concord.png" alt="Air Jordan 11" class="product-img" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="product-category">Retro 11</span>
+            <h3 class="product-name">Air Jordan 11 'Gratitude / DMP'</h3>
+            <div class="card-footer">
+              <span class="product-price">$230.00</span>
+              <button class="add-card-btn" data-id="aj11-dmp" data-name="Air Jordan 11 'Gratitude'" data-price="230" data-img="assets/jordan-concord.png">+ ADD</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIZE GUIDE MODAL -->
+  <div class="modal-overlay" id="size-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>NIKE AIR JORDAN SIZE GUIDE</h3>
+        <button class="modal-close" id="close-size-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>Air Jordans generally fit true to size. For wide feet, consider going up half a size on Air Jordan 1 High and Retro 4s.</p>
+        <table class="size-table">
+          <thead>
+            <tr>
+              <th>US Men</th>
+              <th>US Women</th>
+              <th>UK</th>
+              <th>EU</th>
+              <th>CM (Foot Length)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>7.0</td><td>8.5</td><td>6.0</td><td>40.0</td><td>25.0 cm</td></tr>
+            <tr><td>7.5</td><td>9.0</td><td>6.5</td><td>40.5</td><td>25.5 cm</td></tr>
+            <tr><td>8.0</td><td>9.5</td><td>7.0</td><td>41.0</td><td>26.0 cm</td></tr>
+            <tr><td>8.5</td><td>10.0</td><td>7.5</td><td>42.0</td><td>26.5 cm</td></tr>
+            <tr><td>9.0</td><td>10.5</td><td>8.0</td><td>42.5</td><td>27.0 cm</td></tr>
+            <tr><td>9.5</td><td>11.0</td><td>8.5</td><td>43.0</td><td>27.5 cm</td></tr>
+            <tr><td>10.0</td><td>11.5</td><td>9.0</td><td>44.0</td><td>28.0 cm</td></tr>
+            <tr><td>10.5</td><td>12.0</td><td>9.5</td><td>44.5</td><td>28.5 cm</td></tr>
+            <tr><td>11.0</td><td>12.5</td><td>10.0</td><td>45.0</td><td>29.0 cm</td></tr>
+            <tr><td>12.0</td><td>13.5</td><td>11.0</td><td>46.0</td><td>30.0 cm</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- SHOPPING BAG SLIDE-OVER DRAWER -->
+  <div class="cart-drawer-overlay" id="cart-overlay">
+    <div class="cart-drawer" id="cart-drawer">
+      <div class="cart-header">
+        <div class="cart-header-title">
+          <h3>YOUR SHOPPING BAG</h3>
+          <span class="cart-items-badge" id="cart-items-count">(0 items)</span>
+        </div>
+        <button class="cart-close" id="cart-close">&times;</button>
+      </div>
+
+      <!-- Free Shipping Bar -->
+      <div class="shipping-bar-container">
+        <div class="shipping-bar-text" id="shipping-bar-text">Add $150.00 more for FREE SHIPPING</div>
+        <div class="shipping-bar-progress">
+          <div class="shipping-bar-fill" id="shipping-progress" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Cart Items List -->
+      <div class="cart-items" id="cart-items">
+        <div class="empty-cart-state">
+          <img src="assets/jordan-logo.png" alt="Empty Bag" class="empty-cart-icon" />
+          <p>Your shopping bag is empty.</p>
+          <button class="btn-secondary" id="continue-shopping">EXPLORE JORDANS</button>
+        </div>
+      </div>
+
+      <!-- Cart Footer -->
+      <div class="cart-footer">
+        <div class="cart-subtotal-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">$0.00</span>
+        </div>
+        <div class="cart-subtotal-row text-muted">
+          <span>Estimated Shipping</span>
+          <span id="cart-shipping">Calculated at checkout</span>
+        </div>
+        <div class="cart-total-row">
+          <span>Total</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+        <button class="checkout-btn" id="checkout-btn">PROCEED TO SECURE CHECKOUT</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast">
+    <span id="toast-message">Item added to bag!</span>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="assets/jordan-logo.png" alt="Air Jordan Jumpman" class="footer-jumpman" />
+          <span>NIKE AIR JORDAN</span>
+        </div>
+        <p class="footer-tagline">
+          Defy gravity. The standard of basketball performance and luxury streetwear culture since 1985.
+        </p>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>FEATURED</h4>
+        <a href="#hero">Air Jordan 1 High</a>
+        <a href="#featured">Air Jordan 4 Retro</a>
+        <a href="#featured">Air Jordan 11</a>
+        <a href="#collection">Travis Scott Collabs</a>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>SERVICES</h4>
+        <a href="#size-guide" id="footer-size-link">Size Chart</a>
+        <a href="#">Order Tracking</a>
+        <a href="#">Flight Club Membership</a>
+        <a href="#">Store Locator</a>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>STAY IN FLIGHT</h4>
+        <p>Subscribe for exclusive early-access drop alerts & secret releases.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit">JOIN</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-content">
+        <p>&copy; 2026 NIKE, Inc. & Jordan Brand. Crafted with passion by <a href="https://github.com/Aniket9525-oss" target="_blank" rel="noopener"><strong>Aniket</strong></a>.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Sale</a>
+          <a href="#">Nike Air Heritage</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
